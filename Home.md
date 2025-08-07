@@ -1,0 +1,2 @@
+Welcome to the meme_generator wiki!
+It's an opensource meme generator client application, then every user provide a picture into the app with sample image and build meme using AI assistance to produce expected final image. 
